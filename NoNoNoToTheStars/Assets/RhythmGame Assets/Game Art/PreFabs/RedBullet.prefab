@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6009012954035003244}
   - component: {fileID: 1052230287621175678}
   - component: {fileID: 5976267601497654262}
+  - component: {fileID: 7905742511550077077}
   - component: {fileID: -6361435803452233550}
   m_Layer: 0
   m_Name: RedBullet
@@ -43,7 +44,7 @@ SpriteRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1374347710396826155}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -157,6 +158,21 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0.013567448, y: 0.014699101}
   m_Radius: 0.13440776
+--- !u!114 &7905742511550077077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1374347710396826155}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0b4548154690c64984dd1e78d0cd8d1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Note
+  noteRestriction: 0
+  input: 97
+  assignedTIme: 0
 --- !u!114 &-6361435803452233550
 MonoBehaviour:
   m_ObjectHideFlags: 0
