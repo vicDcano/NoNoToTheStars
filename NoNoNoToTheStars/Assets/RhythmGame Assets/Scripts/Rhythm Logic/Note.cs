@@ -3,35 +3,37 @@ using UnityEngine;
 public class Note : MonoBehaviour
 {
     [Header("Note")]
-    public Melanchall.DryWetMidi.MusicTheory.NoteName noteRestriction;
-    public KeyCode input;
+    public string matchingTag;
+    public string statueTag;
+    public float speed = 7f;
 
-    double timeInstatiated;
-    public float assignedTIme;
+    private SpriteRenderer spriteRenderer;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        timeInstatiated = SongManager.GetAudioSourceTime();
+        spriteRenderer = GetComponent<SpriteRenderer>();
+
+        if (spriteRenderer != null)
+        {
+            spriteRenderer.enabled = true; // Ensures the note is visible
+        }
+
+         transform.position = new Vector3(transform.position.x, transform.position.y, 0f);
     }
 
     // Update is called once per frame
     void Update()
     {
-        double timeSinceInstantiated = SongManager.GetAudioSourceTime() - timeInstatiated;
-
-        float t = (float)(timeSinceInstantiated / (SongManager.Instance.noteTime * 2));
-
-        
-
-        if(t > 1)
-        {
-            Destroy(gameObject);
-        }
-        else
-        {
-            transform.localPosition = Vector3.Lerp(Vector3.right * SongManager.Instance.noteSpawnX, Vector3.right * SongManager.Instance.noteHitX, t);
-            GetComponent<SpriteRenderer>().enabled = true;
-        }
+        transform.Translate(Vector2.left * speed * Time.deltaTime, Space.World);
     }
+
+    // private void ColisionEnter2D(Collision2D collision)
+    // {
+    //     if(collision.gameObject.CompareTag(matchingTag))
+    //     {
+    //         Destroy(collision.gameObject);
+    //         Destroy(gameObject);
+    //     }
+    // }
 }

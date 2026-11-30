@@ -2,17 +2,22 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using Melanchall.DryWetMidi.Interaction;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Lane : MonoBehaviour
 {
+    [Header("Midi and Output")]
     public Melanchall.DryWetMidi.MusicTheory.NoteName noteRestriction;
     public KeyCode input;
 
-    public GameObject notePrefab;
+    [Header("Object")]
+    public GameObject notePrefab; // The enemies notes
 
-    List<Note> notes = new List<Note>();
+    [Header("Note Movement")]
+    private List<Note> notes = new List<Note>();
     public List<double> timpeStamps = new List<double>();
+    public float speedLimit = 7f;
 
     int spawnIndex = 0;
     int inputIndex = 0;
@@ -36,53 +41,18 @@ public class Lane : MonoBehaviour
         {
             if(SongManager.GetAudioSourceTime() >= timpeStamps[spawnIndex] - SongManager.Instance.noteTime)
             {
-                var note = Instantiate(notePrefab, transform);
-                notes.Add(note.GetComponent<Note>());
+                GameObject noteOrb = Instantiate(notePrefab, transform.position, Quaternion.identity, transform);
 
-                note.GetComponent<Note>().assignedTIme = (float)timpeStamps[spawnIndex];
+                Note noteScript = noteOrb.GetComponent<Note>();
 
+                if(noteScript != null)
+                {
+                    noteScript.speed = speedLimit;
+                }
                 spawnIndex++;
             }
         }
 
-        if(inputIndex < timpeStamps.Count)
-        {
-            double timeStamp = timpeStamps[inputIndex];
-            double marginOfError = SongManager.Instance.marginOfError;
-            double audioTime = SongManager.GetAudioSourceTime() - (SongManager.Instance.inputDelayInMilliseconds / 100.0);
-
-            if(Input.GetKeyDown(input))
-            {
-                if(Math.Abs(audioTime - timeStamp) < marginOfError)
-                {
-                    Hit();
-                    print($"Hit on {inputIndex} note");
-                    Destroy(notes[inputIndex].gameObject);
-                    inputIndex++;
-                }
-
-                else
-                {
-                    print($"Hit innaccurate on {inputIndex} note with {Math.Abs(audioTime - timeStamp)} delay");
-                }
-            }
-
-            if(timeStamp + marginOfError <= audioTime)
-            {
-                Miss();
-                print($"Missed {inputIndex} note");
-                inputIndex++;
-            }
-        }
     }
 
-    private void Hit()
-    {
-        
-    }
-
-    private void Miss()
-    {
-        
-    }
 }
