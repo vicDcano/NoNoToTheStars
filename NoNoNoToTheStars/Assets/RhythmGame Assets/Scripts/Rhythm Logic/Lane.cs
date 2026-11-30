@@ -1,20 +1,25 @@
-using System;
-using System.Collections;
+/****************************************************************************************************************************************************************
+* 
+* In this script we use the empty game object to spawn the enemies paint ball music notes
+* and gather the data needed to spawn said music notes from the empty game object foward towards the statue.
+*
+****************************************************************************************************************************************************************/
+
 using System.Collections.Generic;
 using Melanchall.DryWetMidi.Interaction;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class Lane : MonoBehaviour
 {
     [Header("Midi and Output")]
     public Melanchall.DryWetMidi.MusicTheory.NoteName noteRestriction;
-    public KeyCode input;
+    public KeyCode input; // Music note Key they will represent from the midi file
 
     [Header("Object")]
-    public GameObject notePrefab; // The enemies notes
+    public GameObject notePrefab; // The enemies paintball notes
 
     [Header("Note Movement")]
+    // Put the notes from the midi file into an array and is set in a que like line
     private List<Note> notes = new List<Note>();
     public List<double> timpeStamps = new List<double>();
     public float speedLimit = 7f;

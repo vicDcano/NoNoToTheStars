@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 2196124092812241448}
   - component: {fileID: 8470904044716549286}
   - component: {fileID: 1314352764199721599}
-  - component: {fileID: 8518237397390960944}
+  - component: {fileID: -6603015074371749263}
   m_Layer: 0
   m_Name: GreenBullet
   m_TagString: GreenBullet
@@ -170,10 +170,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0b4548154690c64984dd1e78d0cd8d1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Note
-  noteRestriction: 0
-  input: 115
-  assignedTIme: 0
---- !u!114 &8518237397390960944
+  matchingTag: GreenBullet
+  statueTag: Statue
+  speed: 7
+--- !u!114 &-6603015074371749263
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -182,6 +182,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 2052131748107514973}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e69549c5ec8d80c4997f884907c06f15, type: 3}
+  m_Script: {fileID: 11500000, guid: fa32f80df56581ec3906140025bd85b0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GreenBulletCollide
+  m_EditorClassIdentifier: Assembly-CSharp::DestroyOtherOrb
+  matchingTag: GreenBullet
+  canDefaceSatue: 1

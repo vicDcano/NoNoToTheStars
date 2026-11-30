@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 7744165338404304035}
   - component: {fileID: 5097987275171074795}
   - component: {fileID: 5404905239128182916}
-  - component: {fileID: 5201249141950151094}
+  - component: {fileID: 1381520426129645026}
   m_Layer: 0
   m_Name: BlueBullet
   m_TagString: BlueBullet
@@ -170,10 +170,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0b4548154690c64984dd1e78d0cd8d1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Note
-  noteRestriction: 0
-  input: 100
-  assignedTIme: 0
---- !u!114 &5201249141950151094
+  matchingTag: BlueBullet
+  statueTag: Statue
+  speed: 7
+--- !u!114 &1381520426129645026
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -182,6 +182,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 1591565401466715979}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: df2e6c01b0de6914d9e05ffde71e99fa, type: 3}
+  m_Script: {fileID: 11500000, guid: fa32f80df56581ec3906140025bd85b0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BulletCollide
+  m_EditorClassIdentifier: Assembly-CSharp::DestroyOtherOrb
+  matchingTag: BlueBullet
+  canDefaceSatue: 1

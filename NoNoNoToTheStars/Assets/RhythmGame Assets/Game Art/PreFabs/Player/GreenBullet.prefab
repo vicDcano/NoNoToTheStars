@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 8920784052164618401}
   - component: {fileID: 5018157252321698181}
   - component: {fileID: 2274632792707270090}
-  - component: {fileID: 4121223353992593399}
+  - component: {fileID: 4711711126735964776}
   m_Layer: 0
   m_Name: GreenBullet
   m_TagString: GreenBullet
@@ -157,7 +157,7 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0.019224882, y: 0.0041997433}
   m_Radius: 0.13343918
---- !u!114 &4121223353992593399
+--- !u!114 &4711711126735964776
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -166,6 +166,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4382653705419467615}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e69549c5ec8d80c4997f884907c06f15, type: 3}
+  m_Script: {fileID: 11500000, guid: fa32f80df56581ec3906140025bd85b0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GreenBulletCollide
+  m_EditorClassIdentifier: Assembly-CSharp::DestroyOtherOrb
+  matchingTag: GreenBullet

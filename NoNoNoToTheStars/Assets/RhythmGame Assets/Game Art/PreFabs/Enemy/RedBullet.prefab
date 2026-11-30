@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 1052230287621175678}
   - component: {fileID: 5976267601497654262}
   - component: {fileID: 7905742511550077077}
-  - component: {fileID: -6361435803452233550}
+  - component: {fileID: 7584266985424302617}
   m_Layer: 0
   m_Name: RedBullet
   m_TagString: RedBullet
@@ -170,10 +170,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0b4548154690c64984dd1e78d0cd8d1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Note
-  noteRestriction: 0
-  input: 97
-  assignedTIme: 0
---- !u!114 &-6361435803452233550
+  matchingTag: RedBullet
+  statueTag: Statue
+  speed: 7
+--- !u!114 &7584266985424302617
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -182,6 +182,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 1374347710396826155}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bc724222c28578e4dab81b582fce4f70, type: 3}
+  m_Script: {fileID: 11500000, guid: fa32f80df56581ec3906140025bd85b0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RedBulletCollide
+  m_EditorClassIdentifier: Assembly-CSharp::DestroyOtherOrb
+  matchingTag: RedBullet
+  canDefaceSatue: 1

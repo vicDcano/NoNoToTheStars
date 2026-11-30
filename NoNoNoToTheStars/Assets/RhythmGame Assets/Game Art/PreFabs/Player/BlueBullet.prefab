@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6628011548246808747}
   - component: {fileID: 6734976011193004501}
   - component: {fileID: 3278419832447871283}
-  - component: {fileID: 2333548693606212642}
+  - component: {fileID: -826499280186807791}
   m_Layer: 0
   m_Name: BlueBullet
   m_TagString: BlueBullet
@@ -157,7 +157,7 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0.023429513, y: 0.025003195}
   m_Radius: 0.14764035
---- !u!114 &2333548693606212642
+--- !u!114 &-826499280186807791
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -166,6 +166,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4506746181752189540}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: df2e6c01b0de6914d9e05ffde71e99fa, type: 3}
+  m_Script: {fileID: 11500000, guid: fa32f80df56581ec3906140025bd85b0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BulletCollide
+  m_EditorClassIdentifier: '::'
+  matchingTag: BlueBullet

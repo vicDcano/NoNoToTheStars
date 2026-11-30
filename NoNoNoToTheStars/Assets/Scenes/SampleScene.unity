@@ -642,12 +642,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 591837569}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dc98c0afe06e2584baa4d1228ed1a73f, type: 3}
+  m_Script: {fileID: 11500000, guid: f9f440bcf1195c895be80a6a1cf8694d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BlueBulletSpawn
-  blueBullet: {fileID: 7744165338404304035, guid: 109e84ab90dd8744d9d55ad53572618b, type: 3}
-  speed: 2
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBeatNote
+  paintBall: {fileID: 6734976011193004501, guid: b2ae2f35c1037714e9e427dfb0873d81, type: 3}
+  speed: 5
   destroyTime: 1
+  keyPress: d
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -780,7 +781,7 @@ GameObject:
   - component: {fileID: 786680528}
   m_Layer: 0
   m_Name: prayingWoman
-  m_TagString: Untagged
+  m_TagString: Statue
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -859,6 +860,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StatueHealthMonitor
   health: 3
+  matchingTags: []
 --- !u!212 &786680530
 SpriteRenderer:
   serializedVersion: 2
@@ -1004,12 +1006,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 961296291}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5874afe3b7aad3e469b2eb22401e5b13, type: 3}
+  m_Script: {fileID: 11500000, guid: f9f440bcf1195c895be80a6a1cf8694d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GreenBulletSpawn
-  greenBullet: {fileID: 2196124092812241448, guid: 85ec6895f48bd2046930da5ed2df4277, type: 3}
-  speed: 2
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBeatNote
+  paintBall: {fileID: 5018157252321698181, guid: 8b3924ab740c74f4d9cfcadfd0adb4f0, type: 3}
+  speed: 5
   destroyTime: 1
+  keyPress: s
 --- !u!1 &961850256
 GameObject:
   m_ObjectHideFlags: 0
@@ -1741,7 +1744,7 @@ MonoBehaviour:
   - {fileID: 2036348789}
   - {fileID: 171547224}
   - {fileID: 1652197349}
-  bulletSpawnPoint: {fileID: 591837569}
+  bulletSpawnPoint: {fileID: 1652197348}
   songDelayInSeconds: 0
   marginOfError: 0.17
   inputDelayInMilliseconds: 0
@@ -1789,12 +1792,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 1454525943}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f02e149f6fcb66745a1491eb34fd49bd, type: 3}
+  m_Script: {fileID: 11500000, guid: f9f440bcf1195c895be80a6a1cf8694d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RedBulletSpawn
-  redBullet: {fileID: 1052230287621175678, guid: c2957f9006be16b4997587491b1a8e8a, type: 3}
-  speed: 2
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBeatNote
+  paintBall: {fileID: 8408920953476076134, guid: 0a995f46f2937ba489715b40792e89d6, type: 3}
+  speed: 5
   destroyTime: 1
+  keyPress: a
 --- !u!1 &1652197348
 GameObject:
   m_ObjectHideFlags: 0
@@ -2229,7 +2233,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1993482451}
   - component: {fileID: 1993482452}
-  - component: {fileID: 1993482453}
   m_Layer: 0
   m_Name: RedProtector_0
   m_TagString: Untagged
@@ -2311,23 +2314,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &1993482453
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1993482450}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6a3a9a74082d7b742879db5e5097deaf, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Lane
-  noteRestriction: 0
-  input: 0
-  notePrefab: {fileID: 0}
-  timpeStamps: []
-  speedLimit: 7
 --- !u!1 &2036348787
 GameObject:
   m_ObjectHideFlags: 0
@@ -2374,7 +2360,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Lane
   noteRestriction: 1
   input: 97
-  notePrefab: {fileID: 1591565401466715979, guid: 109e84ab90dd8744d9d55ad53572618b, type: 3}
+  notePrefab: {fileID: 1374347710396826155, guid: c2957f9006be16b4997587491b1a8e8a, type: 3}
   timpeStamps: []
   speedLimit: 7
 --- !u!1 &2037819860

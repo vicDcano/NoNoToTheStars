@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 7561307214034979984}
   - component: {fileID: 8408920953476076134}
   - component: {fileID: 1873385671163647540}
-  - component: {fileID: 1554703094060120842}
+  - component: {fileID: 6857403819183252827}
   m_Layer: 0
   m_Name: RedBullet
   m_TagString: RedBullet
@@ -157,7 +157,7 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0.013567448, y: 0.014699101}
   m_Radius: 0.13440776
---- !u!114 &1554703094060120842
+--- !u!114 &6857403819183252827
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -166,6 +166,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 3786269987551490847}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bc724222c28578e4dab81b582fce4f70, type: 3}
+  m_Script: {fileID: 11500000, guid: fa32f80df56581ec3906140025bd85b0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RedBulletCollide
+  m_EditorClassIdentifier: Assembly-CSharp::DestroyOtherOrb
+  matchingTag: RedBullet
