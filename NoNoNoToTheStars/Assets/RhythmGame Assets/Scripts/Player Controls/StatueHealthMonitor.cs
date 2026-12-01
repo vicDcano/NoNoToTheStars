@@ -12,8 +12,18 @@ public class StatueHealthMonitor : MonoBehaviour
 {
 
     [Header("Health Value")]
-    public int health = 3;
+    public static int health = 3;
     public int damageInTake = 1; // In case we want to be unforgiving increase the damage could be done to the statue
+
+    public static int SetHealth()
+    {
+        return health;
+    }
+
+    public static int CurrentHealth()
+    {
+        return health;
+    }
 
     // Call this function when the damage is taken in subtracting itself from the global variable
     public void TakeDamage(int damage)
