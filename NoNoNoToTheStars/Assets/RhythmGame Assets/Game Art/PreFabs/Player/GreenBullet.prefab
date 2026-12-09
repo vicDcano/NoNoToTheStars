@@ -170,3 +170,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestroyOtherOrb
   matchingTag: GreenBullet
+  canDefaceSatue: 0
+  zone: []
+  zoneName: []

@@ -5,13 +5,16 @@
 *
 ****************************************************************************************************************************************************************/
 
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class PlayerBeatNote : MonoBehaviour
 {
     [Header("GameObject")]
-    public Rigidbody2D paintBall;
+    public GameObject playerNote;
+    private Transform note;
+    private List<Transform> noteArray = new List<Transform>();
 
     public PlayerControls inputAction; // Calling out the Action Control feature of Unity 6
 
@@ -26,6 +29,24 @@ public class PlayerBeatNote : MonoBehaviour
     void Awake()
     {
         inputAction = new PlayerControls();
+    }
+
+    void Update()
+    {
+        float move = Mathf.Abs(speed) * Time.deltaTime;
+
+        for(int i = noteArray.Count - 1; i >= 0; i--)
+        {
+            Transform note = noteArray[i];
+
+            if(note == null)
+            {
+                noteArray.Remove(noteArray[i]);
+                continue;
+            }
+
+            note.transform.Translate(Vector2.right * move, Space.World);
+        }
     }
 
     // The following two voids make sure that the controls and input work
@@ -55,12 +76,19 @@ public class PlayerBeatNote : MonoBehaviour
         // That we set up in the inpector to know what object prefab we have to spawn
         if(context.performed && context.control.name == keyPress)
         {
+            GameObject copyNote = Instantiate(playerNote, transform.position, Quaternion.identity);
+
             // Moves the game object across the x-axis and a fixed y-axis via the spawn point
-            Rigidbody2D obj = Instantiate(paintBall, transform.position, Quaternion.identity);
-            obj.linearVelocity = Vector2.right * Mathf.Abs(speed);
+            // Rigidbody2D obj = Instantiate(paintBall, transform.position, Quaternion.identity);
+            // obj.linearVelocity = Vector2.right * Mathf.Abs(speed);
+
+            //copyNote.transform.position = new Vector3(transform.position.x, transform.position.y, 0f);
+
+            noteArray.Add(copyNote.transform);
             
              // Later needs to be adjusted with the flow of the tempo and speed
-            Destroy(obj.gameObject, destroyTime);
+            Destroy(copyNote.gameObject, destroyTime);
         }
     }
+
 }

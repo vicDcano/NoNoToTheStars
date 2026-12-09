@@ -169,4 +169,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa32f80df56581ec3906140025bd85b0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestroyOtherOrb
+  scoreTracker: {fileID: 0}
   matchingTag: RedBullet
+  canDefaceSatue: 0
+  zone:
+  - {fileID: 2283775028509924278, guid: 21b578591edd832e98766d756d1c8b03, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}

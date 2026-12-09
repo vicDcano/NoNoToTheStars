@@ -2,15 +2,7 @@ using UnityEngine;
 
 public class ScoreDetection : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public enum AreaNames {Perfect, Good, Okay, Miss}
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    public AreaNames areaNames = AreaNames.Perfect;
 }
